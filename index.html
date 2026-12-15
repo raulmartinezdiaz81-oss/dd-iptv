@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>DD IPTV</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#101012">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DD IPTV">
+<link rel="apple-touch-icon" href="data:image/png;base64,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hMoyH40Gs+5zXdcVRUmSSNOMdrs7U3bwcYAkSYqiNB0qfNq3ps/xZC9blGW32337H//Pn//FXz548NCGA+tPDE3TMEb18lv/yRln086f7PvGOc+y7Kd/+qfCKPy9//4HmxG8zTHClmWXZVFVleO0yrKcKftFiGyatiTcMmhV17hVFIXvT0zTard7AGg8HpxaV04CkiT9+003fexjn6i3cAiBLMuqqrZarcXFhTPP2L979+6FhQVZlimlJ7UNKYpiz57db33zH/7sz71qNJpLs3F+IITyPH/nu959bGmJTINtCcGKohim2e/19uzZfcb+fbt27XJdhzEu6s3OeXHOeZ7nr3zFy++//zt//Z73app2al3FjmsLuQ0hIVnXV0er5SNbhBBJVC2nlOq64ThuzTOmaU+rZdNPpUNzghBy992H3/2//lrT1rzZ9UmKLMsL/f4FF5z/zGd+/7P+ww+ec87ZADD/NirP8yc96fLffv3rfvN1r9/c/AmEEKX0n/75I3fefVhpOidE1xHGGNu2tX//viuf/OTnPOeHrr3mase286KY88Zyzhnjr/vN3zh06Bu33Hrrhl1kHMCybHUqtwEAw+FybR9pmkiSJIr3eN5EUlWt210IQ9+y7KIoGqpyIOyj0+kxztM0ORX3+fyQJMkw9Eeb9jnnR48de+jhI//2+S/8+V+883nP/eFXveoVF1144fx3OcuyF7/oJz7/hS/+y798csYETx2aphm6Lj+K5yqO429+887bb//GBz/04UsuvvgVP/ezP/IjL9Q0dU7jrqrKdd3ffv3rfu6Vv5Dns6IH8wNjHAReNWWgjFXD4XKvt9jrLYzHQ03T6rJOeDBYkmW52+2XZen7k6Yuvdi/jEYDwzBbrc528DMihAghqqpoqjqZeO/7u//90y992V+9570AaM5lgnMuSeTXf+1Xu915M9M3CxhjWZbFonDw0KHX/MbrfumXf+Wee++df5nI8/xpT3vqT774J0QK5AaAAMIwrPcm4v+EilNRFN1unxCpDg7EAFz8TVEUjPH6148xRstyG4qHEkJ0TRuPJ7/zu//9jf/v72RZNqd9FEV56SUXv+hFP77hW3yKEHdblqV/+9znfvblr/rSl66fnyBzzl/1ylf0e70NW/ajnTcJLQVFUWvChx2nledZnRZXpz2JfpimaduukBXbniGkhBBZlt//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">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:#101012;color:#f2f2f2;font-family:system-ui,Roboto,Arial,sans-serif}
+body{min-height:100vh;background:
+ repeating-linear-gradient(45deg,rgba(255,255,255,.055) 0 3px,transparent 3px 30px),
+ repeating-linear-gradient(-45deg,rgba(255,255,255,.04) 0 3px,transparent 3px 30px),#101012}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+:focus{outline:3px solid #ffd23c;outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 40px}
+body.tv .wrap{max-width:1500px;padding:28px 48px 60px;font-size:22px}
+body.tv button,body.tv input{font-size:22px}
+.logo{width:min(300px,62vw);aspect-ratio:1;margin:18px auto 8px;background:linear-gradient(145deg,#3a3d42,#17181b 60%);border:5px solid #c81e23;border-radius:17%;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 0 0 3px #777,0 10px 30px rgba(0,0,0,.6)}
+.logo .dd{font-size:clamp(64px,18vw,118px);font-weight:900;line-height:.95;letter-spacing:2px}
+.logo .iptv{font-weight:800;letter-spacing:4px;font-size:clamp(16px,4.5vw,24px)}
+.logo .sub{color:#cfcfcf;font-size:clamp(11px,3vw,15px);letter-spacing:2px;margin-top:6px}
+body.tv .logo{width:340px}
+.menu{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.big{width:100%;padding:19px 16px;border-radius:20px;border:2px solid rgba(255,255,255,.55);background:rgba(30,30,34,.82);color:#fff;font-weight:900;font-size:clamp(19px,5.4vw,27px);text-align:center}
+.big small{display:block;font-weight:600;font-size:14px;color:#cfcfcf;margin-top:5px;line-height:1.35}
+.big:active,.big:focus{background:#2c2f36}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.yellow{color:#ffd23c}.mint{color:#5ee8c7}.red{color:#ff6b6b}
+h1{font-size:clamp(24px,6vw,36px);margin:8px 0 4px}
+.help{color:#d6d6d6;line-height:1.5;margin:6px 0 16px}
+.card{background:rgba(28,28,32,.92);border:1px solid #444;border-radius:18px;padding:16px;margin:12px 0}
+label{display:block;font-weight:800;margin:14px 0 6px}
+input,textarea{width:100%;padding:14px;border-radius:12px;border:2px solid #555;background:#17181b;color:#fff}
+textarea{min-height:110px}
+.btn{padding:13px 18px;border-radius:14px;border:2px solid #666;background:#26282e;color:#fff;font-weight:800;margin:6px 6px 6px 0}
+.btn.primary{background:#c81e23;border-color:#ff8a8a}
+.btn.gold{background:#5a4700;border-color:#ffd23c;color:#ffe58a}
+.btn:disabled{opacity:.45}
+.topbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.back{padding:11px 16px;border-radius:12px;border:2px solid #666;background:#26282e;color:#fff;font-weight:900}
+.hidden{display:none!important}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:10px 15px;border-radius:999px;border:2px solid #555;background:#22242a;color:#eee;font-weight:800;max-width:70vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip.on{background:#c81e23;border-color:#ffb3b3}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}
+body.tv .grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.chan{background:rgba(30,30,35,.94);border:1px solid #4a4a4a;border-radius:16px;padding:12px;text-align:left;color:#fff;min-height:128px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.chan img{width:100%;height:56px;object-fit:contain;background:rgba(255,255,255,.06);border-radius:10px}
+.chan .nm{font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+.chan .grp{color:#bbb;font-size:13px;overflow-wrap:anywhere}
+.chan .star{align-self:flex-end;background:none;border:none;font-size:24px;color:#888;padding:2px 6px}
+.chan .star.on{color:#ffd23c}
+.listitem{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.listitem .grow{flex:1 1 200px;min-width:0}
+.listitem .grow b{overflow-wrap:anywhere}
+.mut{color:#bbb;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:#333;border:1px solid #666;font-size:12px;font-weight:800;margin:2px}
+.badge.ok{background:#123d24;border-color:#2e9e5b}.badge.warn{background:#4d3b00;border-color:#ffd23c}
+#player{position:fixed;inset:0;background:#000;z-index:50;display:flex;flex-direction:column}
+#player video{flex:1;width:100%;height:100%;min-height:0;background:#000}
+#pbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px;background:rgba(10,10,12,.94)}
+#pbar .ttl{flex:1 1 160px;font-weight:900;min-width:0;overflow-wrap:anywhere}
+.pbtn{padding:11px 14px;border-radius:12px;border:2px solid #666;background:#26282e;color:#fff;font-weight:900}
+#perr{color:#ffb3b3;padding:0 14px 10px;background:rgba(10,10,12,.94);line-height:1.45}
+.steps{counter-reset:paso;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:paso;background:rgba(30,30,35,.92);border:1px solid #4a4a4a;border-radius:16px;padding:14px 14px 14px 58px;margin:10px 0;position:relative;line-height:1.5}
+.steps li:before{content:counter(paso);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:#c81e23;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.qrbox{text-align:center}
+.qrbox canvas{background:#fff;padding:12px;border-radius:14px;max-width:78vw;height:auto}
+.code{font-size:clamp(34px,10vw,54px);font-weight:900;letter-spacing:8px;text-align:center}
+.ip{font-size:clamp(20px,6vw,30px);font-weight:900;text-align:center;overflow-wrap:anywhere}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;z-index:99;background:#26282e;border:2px solid #ffd23c;color:#fff;padding:13px 18px;border-radius:14px;font-weight:800;max-width:92vw;text-align:center}
+.spin{display:inline-block;width:20px;height:20px;border:3px solid #666;border-top-color:#ffd23c;border-radius:50%;animation:g 0.8s linear infinite;vertical-align:-4px}
+@keyframes g{to{transform:rotate(360deg)}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.tab{padding:11px 15px;border-radius:12px;border:2px solid #555;background:#22242a;color:#fff;font-weight:800}
+.tab.on{background:#c81e23;border-color:#ffb3b3}
+.cand{display:block;width:100%;text-align:left;margin:8px 0;padding:14px;border-radius:14px;border:1px solid #555;background:#22242a;color:#fff;line-height:1.45;overflow-wrap:anywhere}
+@media(max-width:430px){.row2{grid-template-columns:1fr 1fr}.big{padding:16px 8px}.grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}}
+</style></head><body>
+<div class="wrap" id="app"></div>
+<div id="player" class="hidden">
+  <video id="vid" controls playsinline autoplay></video>
+  <div id="perr" class="hidden"></div>
+  <div id="pbar">
+    <div class="ttl" id="ptitle"></div>
+    <button class="pbtn" id="pprev">⏮ Anterior</button>
+    <button class="pbtn" id="pnext">Siguiente ⏭</button>
+    <button class="pbtn" id="pfav">☆ Favorito</button>
+    <button class="pbtn hidden" id="ptotv">📺 Enviar a la TV</button>
+    <button class="pbtn" id="pext">Abrir fuera</button>
+    <button class="pbtn" id="pclose">✕ Cerrar</button>
+  </div>
+</div>
+<div id="toast" class="hidden"></div>
+<script src="hls.min.js"></script>
+<script src="qrcode.min.js"></script>
+<script>
+'use strict';
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function b64d(s){try{return decodeURIComponent(escape(atob(s)))}catch(e){try{return atob(s)}catch(e2){return ''}}}
+var toastT=null;
+function toast(m){var t=$('toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.add('hidden')},4200)}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem('dd4-'+k)||'null');localStorage.setItem('dd4-'+k,JSON.stringify(v))}catch(e){return null}}
+var INFO={tv:false,ip:''};
+try{INFO=JSON.parse(AndroidDD.info())}catch(e){}
+if(INFO.tv)document.body.classList.add('tv');
+var LISTS=store('lists')||[];           // {id,name,type:'url'|'xtream'|'file',url,server,user,passEnc,content}
+var FAVS=store('favs')||[];             // channel objects
+var RECS=store('recs')||[];
+var LAST=store('last')||null;           // {name,url,builtin}
+var TVCONN=store('tvconn')||null;       // {ip,port,code}
+var screen='home', curChannels=[], curListName='', curCat='Todos', curQuery='', shown=240, playIdx=-1, playList=[];
+var WEB_URL='https://raulmartinezdiaz81-oss.github.io/dd-iptv/';
+function compartirWeb(){var t='DD IPTV en el navegador (iPhone, iPad o cualquier dispositivo): '+WEB_URL+' Ábrelo en Safari y añádelo a pantalla de inicio.';if(IS_APP&&AndroidDD.compartir){AndroidDD.compartir(t)}else if(navigator.share){navigator.share({title:'DD IPTV',text:t,url:WEB_URL}).catch(function(){})}else{copiar(WEB_URL);toast('Enlace copiado: '+WEB_URL)}}
+var BUILTIN=[
+ {id:'tdtchannels',name:'TDTChannels',desc:'Canales TDT en abierto. Se descarga de su fuente oficial cada vez que la abres, así que va actualizada a la par.',url:'https://www.tdtchannels.com/lists/tv.m3u8',auto:true},
+ {id:'tdtspain',name:'TDT Spain',desc:'La lista que sacamos de la aplicación TDT Spain (solo enlaces directos). Va guardada dentro de la app: no tiene fuente pública para actualizarse sola.',asset:'tdtspain.m3u',auto:false}
+];
+function saveAll(){store('lists',LISTS);store('favs',FAVS);store('recs',RECS);store('last',LAST);store('tvconn',TVCONN)}
+function isFav(u){return FAVS.some(function(c){return c.url===u})}
+function toggleFav(c){if(isFav(c.url)){FAVS=FAVS.filter(function(x){return x.url!==c.url});toast('Quitado de favoritos')}else{FAVS.unshift(c);toast('⭐ Guardado en favoritos')}saveAll()}
+function addRec(c){RECS=RECS.filter(function(x){return x.url!==c.url});RECS.unshift(c);RECS=RECS.slice(0,60);saveAll()}
+
+/* ---------- descargas por puente nativo (sin CORS) ---------- */
+var fetchSeq=0, fetchWait={};
+function fetchText(url){return new Promise(function(res,rej){
+  if(window.AndroidDD&&AndroidDD.fetchText){var id='f'+(++fetchSeq);fetchWait[id]={res:res,rej:rej};AndroidDD.fetchText(id,url);
+    setTimeout(function(){if(fetchWait[id]){delete fetchWait[id];rej(new Error('La descarga ha tardado demasiado'))}},60000);
+  }else{fetch(url).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(res,rej)}
+})}
+window.__fetchCb=function(b64){var t=b64d(b64),i1=t.indexOf('\n'),i2=t.indexOf('\n',i1+1);
+  var id=t.slice(0,i1),ok=t.slice(i1+1,i2)==='1',body=t.slice(i2+1),w=fetchWait[id];if(!w)return;delete fetchWait[id];
+  if(ok)w.res(body);else w.rej(new Error(body||'Error de red'))};
+
+/* ---------- análisis M3U ---------- */
+function parseM3U(text){
+  var lines=String(text||'').split(/\r?\n/),out=[],cur=null;
+  for(var i=0;i<lines.length;i++){var ln=lines[i].trim();if(!ln)continue;
+    if(ln.indexOf('#EXTINF')===0){cur={name:'Canal',logo:'',group:'Sin categoría',url:''};
+      var m=ln.match(/tvg-logo="([^"]*)"/);if(m)cur.logo=m[1];
+      m=ln.match(/group-title="([^"]*)"/);if(m&&m[1])cur.group=m[1].split(';')[0].trim()||'Sin categoría';
+      var ci=ln.lastIndexOf(',');if(ci>=0&&ln.slice(ci+1).trim())cur.name=ln.slice(ci+1).trim();
+    }else if(ln[0]==='#'){continue;
+    }else{if(!cur)cur={name:'Canal',logo:'',group:'Sin categoría',url:''};
+      cur.url=ln;if(!cur.name||cur.name==='Canal'){try{cur.name=decodeURIComponent(ln.split('/').pop().split('?')[0])||'Canal'}catch(e){}}
+      out.push(cur);cur=null}}
+  return out;
+}
+function isStreamUrl(u){return /\.(m3u8|mpd|mp4|mkv|ts|mov|webm)(\?|#|$)/i.test(u)||/^acestream:\/\//i.test(u)}
+
+
+/* ---------- puentes con alternativa web (iOS/PWA) ---------- */
+var IS_APP=!!window.AndroidDD;
+function cifrar(t){if(IS_APP)return AndroidDD.cifrar(t);return 'web:'+btoa(unescape(encodeURIComponent(t)))}
+function descifrar(t){if(!t)return '';if(t.indexOf('web:')===0){try{return decodeURIComponent(escape(atob(t.slice(4))))}catch(e){return ''}}if(IS_APP)return AndroidDD.descifrar(t);return ''}
+function abrirFuera(u){if(IS_APP)return AndroidDD.abrirExterno(u);window.open(u,'_blank');return true}
+function copiar(t){if(IS_APP)return AndroidDD.copiar(t);if(navigator.clipboard)navigator.clipboard.writeText(t);return true}
+function leerAsset(n){if(IS_APP)return Promise.resolve(AndroidDD.readAsset(n));return fetch(n).then(function(r){return r.text()})}
+
+/* ---------- navegación ---------- */
+function go(s){screen=s;window.scrollTo(0,0);render()}
+window.__back=function(){
+  if(!$('player').classList.contains('hidden')){closePlayer();return 1}
+  if(screen!=='home'){go('home');return 1}
+  return 0;
+};
+function topbar(title,help){
+  return '<div class="topbar"><button class="back" onclick="go(\'home\')">⬅ Inicio</button><h1 style="margin:0">'+esc(title)+'</h1></div>'
+    +(help?'<p class="help">'+help+'</p>':'');
+}
+function render(){
+  if(screen==='home')return renderHome();
+  if(screen==='lists')return renderLists();
+  if(screen==='add')return renderAdd();
+  if(screen==='channels')return renderChannels();
+  if(screen==='link')return renderLink();
+  if(screen==='strm')return renderStrm();
+  if(screen==='tv')return renderTv();
+  if(screen==='help')return renderHelp();
+}
+function renderHome(){
+  var last=LAST?esc(LAST.name):'Todavía no has abierto ninguna lista';
+  var tvBadge=TVCONN?'<span class="badge ok">📺 TV conectada: '+esc(TVCONN.ip)+'</span>':'';
+  $('app').innerHTML=
+   '<div class="logo"><div class="dd">DD</div><div class="iptv">IPTV 📡</div><div class="sub">DIOGENS DIGITAL 4.0</div></div>'
+  +(tvBadge?'<p style="text-align:center">'+tvBadge+'</p>':'')
+  +'<div class="menu">'
+  +'<button class="big" onclick="openLast()">📺 ÚLTIMA LISTA ABIERTA<small>'+last+'</small></button>'
+  +'<button class="big" onclick="go(\'lists\')">📁 MIS LISTAS<small>Las de serie (TDTChannels y TDT Spain) y las tuyas</small></button>'
+  +'<div class="row2">'
+  +'<button class="big yellow" onclick="go(\'add\')">➕ AÑADIR LISTA<small>M3U, Xtream o archivo</small></button>'
+  +'<button class="big mint" onclick="go(\'strm\')">🔗 STRM<small>Abrir un enlace .strm</small></button>'
+  +'</div>'
+  +'<button class="big" onclick="go(\'link\')">🌐 VER ENLACE<small>Pega cualquier enlace de una página y te enseño los vídeos que lleve dentro para verlos a pantalla completa</small></button>'
+  +'<button class="big" onclick="go(\'tv\')">📡 CONECTAR CON TV<small>Lo que pongas en el móvil se verá en la tele. Guía paso a paso dentro</small></button>'
+  +'<button class="big" onclick="compartirWeb()">🔗 COMPARTIR VERSIÓN WEB<small>Para iPhone, iPad o cualquier dispositivo: enlace para abrir en Safari y añadir a pantalla de inicio</small></button>'
+  +'<button class="big" onclick="go(\'help\')">❓ AYUDA<small>Qué es cada cosa, explicado sencillo</small></button>'
+  +'</div>'
+  +'<p class="mut" style="text-align:center;margin-top:18px">DD IPTV 4.0 · '+(INFO.tv?'Modo TV: muévete con el mando y pulsa OK':'Móvil y tablet')+(IS_APP?'':' · Versión web')+'</p>';
+  var f=document.querySelector('.big');if(f&&INFO.tv)f.focus();
+}
+function renderHelp(){
+  $('app').innerHTML=topbar('Ayuda','Todo explicado sencillo:')
+  +'<div class="card"><b>📁 Mis listas</b><p class="mut">Trae de serie <b>TDTChannels</b>, que se descarga de su fuente oficial cada vez que la abres y por eso va actualizada a la par que la original, y <b>TDT Spain</b>, guardada dentro de la app porque esa aplicación no publica una fuente para actualizarse sola. Ahí también están las listas que añadas tú.</p></div>'
+  +'<div class="card"><b>➕ Añadir lista</b><p class="mut">Pega la dirección de una lista M3U/M3U8, entra con tu cuenta Xtream (servidor, usuario y contraseña) o abre un archivo de lista guardado en el dispositivo. Tu contraseña Xtream se guarda cifrada en el móvil.</p></div>'
+  +'<div class="card"><b>⭐ Favoritos y 🕘 Recientes</b><p class="mut">Dentro de cualquier lista, arriba del todo. La estrella de cada canal lo guarda en favoritos.</p></div>'
+  +'<div class="card"><b>🌐 Ver enlace</b><p class="mut">Pega el enlace de una página de directos o de vídeo. La app busca dentro los enlaces que reproducen y te los enseña para elegir. No todas las páginas dejan: algunas esconden el vídeo o lo protegen, y entonces te lo diré claro.</p></div>'
+  +'<div class="card"><b>📡 Conectar con TV</b><p class="mut">Instala DD IPTV en la tele y en el móvil, con los dos en la misma Wi-Fi. En «Conectar con TV» tienes la guía paso a paso con código QR. Después, en cualquier canal verás el botón «Enviar a la TV».</p></div>'
+  +(IS_APP?'':'<div class="card"><b>🍎 Versión web en iPhone/iPad</b><p class="mut">Funciona desde Safari y se puede añadir a pantalla de inicio. Límites frente a la app de Android: algunas listas y páginas no dejan descargarlas desde el navegador (bloqueo CORS), la tele no puede recibir desde la web (la TV necesita la app de Android) y la contraseña Xtream no se cifra igual de fuerte. Los canales directos y TDT suelen verse bien porque Safari reproduce HLS de serie.</p></div>');
+}
+function openLast(){
+  if(!LAST){toast('Todavía no hay última lista: abre una en Mis listas');go('lists');return}
+  if(LAST.builtin){var b=BUILTIN.filter(function(x){return x.id===LAST.builtin})[0];if(b)return openBuiltin(b)}
+  var l=LISTS.filter(function(x){return x.id===LAST.id})[0];
+  if(l)return openList(l);
+  toast('Esa lista ya no está guardada');go('lists');
+}
+function renderLists(){
+  var h=topbar('Mis listas','Las dos primeras vienen de serie. Toca una para ver sus canales. Con 📺 puedes mandarla a la tele si está conectada.');
+  BUILTIN.forEach(function(b){
+    h+='<div class="card listitem"><div class="grow"><b>'+esc(b.name)+'</b> '
+      +(b.auto?'<span class="badge ok">Se actualiza al abrir</span>':'<span class="badge warn">Guardada en la app</span>')
+      +'<div class="mut">'+esc(b.desc)+'</div></div>'
+      +'<button class="btn primary" onclick="openBuiltinById(\''+b.id+'\')">▶ Abrir</button>'
+      +(TVCONN&&b.url?'<button class="btn gold" onclick="sendListToTv(\''+esc(b.url)+'\',\''+esc(b.name)+'\')">📺 A la TV</button>':'')
+      +'</div>';
+  });
+  if(!LISTS.length)h+='<div class="card"><b>Aún no tienes listas tuyas.</b><p class="mut">Pulsa «Añadir lista» y pega la dirección de tu lista M3U o entra con tu cuenta Xtream.</p><button class="btn primary" onclick="go(\'add\')">➕ Añadir lista</button></div>';
+  LISTS.forEach(function(l){
+    var kind=l.type==='xtream'?'Cuenta Xtream':(l.type==='file'?'Archivo guardado':'Lista M3U');
+    h+='<div class="card listitem"><div class="grow"><b>'+esc(l.name)+'</b> <span class="badge">'+kind+'</span>'
+      +'<div class="mut">'+esc(l.type==='xtream'?l.server:(l.url||'Archivo en el dispositivo'))+'</div></div>'
+      +'<button class="btn primary" onclick="openListById(\''+l.id+'\')">▶ Abrir</button>'
+      +(TVCONN&&l.type==='url'?'<button class="btn gold" onclick="sendListToTv(\''+esc(l.url)+'\',\''+esc(l.name)+'\')">📺 A la TV</button>':'')
+      +'<button class="btn" onclick="editList(\''+l.id+'\')">✏️ Editar</button>'
+      +'<button class="btn" onclick="delList(\''+l.id+'\')">🗑 Borrar</button></div>';
+  });
+  h+='<button class="big yellow" onclick="go(\'add\')">➕ AÑADIR LISTA</button>';
+  $('app').innerHTML=h;
+}
+function openBuiltinById(id){var b=BUILTIN.filter(function(x){return x.id===id})[0];if(b)openBuiltin(b)}
+function openListById(id){var l=LISTS.filter(function(x){return x.id===id})[0];if(l)openList(l)}
+function loading(msg){$('app').innerHTML=topbar('Cargando…','')+'<div class="card"><span class="spin"></span> '+esc(msg)+'</div>'}
+function openBuiltin(b){
+  loading('Descargando '+b.name+(b.auto?' desde su fuente oficial…':'…'));
+  var p=b.url?fetchText(b.url):leerAsset(b.asset);
+  p.then(function(t){var ch=parseM3U(t);
+    if(!ch.length)throw new Error('La lista ha llegado vacía');
+    LAST={name:b.name,builtin:b.id};saveAll();showChannels(b.name,ch);
+  }).catch(function(e){
+    $('app').innerHTML=topbar(b.name,'')+'<div class="card"><b>No se ha podido cargar.</b><p class="mut">'+esc(e.message)
+    +(IS_APP?'':' En la versión web algunas listas bloquean la descarga desde el navegador.')+'</p>'
+    +'<button class="btn primary" onclick="openBuiltinById(\''+b.id+'\')">↻ Reintentar</button>'
+    +'<button class="btn" onclick="go(\'lists\')">Volver a Mis listas</button></div>';
+  });
+}
+function xtreamUrl(l){
+  var base=String(l.server||'').replace(/\/+$/,'');
+  return base+'/get.php?username='+encodeURIComponent(l.user)+'&password='+encodeURIComponent(descifrar(l.passEnc))+'&type=m3u_plus&output=ts';
+}
+function openList(l){
+  loading('Cargando '+l.name+'…');
+  var p;
+  if(l.type==='file')p=Promise.resolve(l.content||'');
+  else if(l.type==='xtream')p=fetchText(xtreamUrl(l));
+  else p=fetchText(l.url);
+  p.then(function(t){var ch=parseM3U(t);
+    if(!ch.length)throw new Error('No se han encontrado canales. Revisa la dirección o los datos de la cuenta.');
+    LAST={name:l.name,id:l.id};saveAll();showChannels(l.name,ch);
+  }).catch(function(e){
+    $('app').innerHTML=topbar(l.name,'')+'<div class="card"><b>No se ha podido cargar la lista.</b><p class="mut">'+esc(e.message)+'</p>'
+    +'<button class="btn primary" onclick="openListById(\''+l.id+'\')">↻ Reintentar</button>'
+    +'<button class="btn" onclick="editList(\''+l.id+'\')">✏️ Revisar datos</button>'
+    +'<button class="btn" onclick="go(\'lists\')">Volver</button></div>';
+  });
+}
+function delList(id){
+  var l=LISTS.filter(function(x){return x.id===id})[0];if(!l)return;
+  if(!confirm('¿Borrar la lista «'+l.name+'»?'))return;
+  LISTS=LISTS.filter(function(x){return x.id!==id});saveAll();toast('Lista borrada');renderLists();
+}
+
+/* ---------- añadir / editar lista ---------- */
+var addTab='url', editingId=null;
+function renderAdd(){
+  var l=editingId?LISTS.filter(function(x){return x.id===editingId})[0]:null;
+  var h=topbar(l?'Editar lista':'Añadir lista','Elige cómo quieres meter tu lista. Todo queda guardado solo en este dispositivo.');
+  h+='<div class="tabs">'
+    +'<button class="tab'+(addTab==='url'?' on':'')+'" onclick="addTab=\'url\';renderAdd()">🔗 Dirección M3U</button>'
+    +'<button class="tab'+(addTab==='xtream'?' on':'')+'" onclick="addTab=\'xtream\';renderAdd()">👤 Cuenta Xtream</button>'
+    +'<button class="tab'+(addTab==='file'?' on':'')+'" onclick="addTab=\'file\';renderAdd()">📄 Archivo</button>'
+    +'<button class="tab'+(addTab==='ace'?' on':'')+'" onclick="addTab=\'ace\';renderAdd()">🅰 AceStream</button></div>';
+  if(addTab==='url'){
+    h+='<div class="card"><label>Nombre de la lista</label><input id="f-name" placeholder="Ej.: Mi lista" value="'+esc(l&&l.type==='url'?l.name:'')+'">'
+      +'<label>Dirección de la lista (M3U / M3U8)</label><input id="f-url" inputmode="url" placeholder="https://…/lista.m3u" value="'+esc(l&&l.type==='url'?l.url:'')+'">'
+      +'<p class="mut">Pega la dirección completa que te hayan dado. Si empieza por http:// sin la «s», la conexión no va cifrada y te avisaré antes de guardar.</p>'
+      +'<button class="btn primary" onclick="saveUrlList()">💾 Guardar y abrir</button></div>';
+  }else if(addTab==='xtream'){
+    h+='<div class="card"><label>Nombre</label><input id="f-name" placeholder="Ej.: Mi cuenta" value="'+esc(l&&l.type==='xtream'?l.name:'')+'">'
+      +'<label>Servidor</label><input id="f-server" inputmode="url" placeholder="http://servidor:puerto" value="'+esc(l&&l.type==='xtream'?l.server:'')+'">'
+      +'<label>Usuario</label><input id="f-user" autocomplete="off" value="'+esc(l&&l.type==='xtream'?l.user:'')+'">'
+      +'<label>Contraseña</label><input id="f-pass" type="password" autocomplete="off" placeholder="'+(l&&l.type==='xtream'?'Déjala vacía para conservar la guardada':'Tu contraseña')+'">'
+      +'<p class="mut">🔒 La contraseña se guarda cifrada en este dispositivo y solo se envía a tu servidor. Si el servidor es http:// sin cifrar, podría verse por el camino: te avisaré.</p>'
+      +'<button class="btn primary" onclick="saveXtream()">💾 Guardar y abrir</button></div>';
+  }else if(addTab==='file'){
+    h+='<div class="card"><label>Nombre de la lista</label><input id="f-name" placeholder="Ej.: Lista del archivo">'
+      +'<label>Archivo .m3u / .m3u8</label><input id="f-file" type="file" accept=".m3u,.m3u8,.txt,text/plain">'
+      +'<p class="mut">El archivo se guarda dentro de la app para abrirlo cuando quieras, sin volver a buscarlo.</p>'
+      +'<button class="btn primary" onclick="saveFileList()">💾 Guardar y abrir</button></div>';
+  }else{
+    h+='<div class="card"><label>Enlace AceStream</label><input id="f-ace" placeholder="acestream://…">'
+      +'<p class="mut">AceStream se reproduce con su aplicación oficial. Si la tienes instalada, se abrirá allí; si no, te llevaré a instalarla.</p>'
+      +'<button class="btn primary" onclick="openAce()">▶ Abrir en AceStream</button></div>';
+  }
+  $('app').innerHTML=h;
+}
+function warnHttp(url){
+  if(/^http:\/\//i.test(url))return confirm('⚠️ Esta dirección es http:// sin cifrar.\n\nLo que envíes (incluida tu contraseña si es Xtream) podría verse por el camino, sobre todo en Wi-Fi públicas.\n\n¿Seguir de todas formas?');
+  return true;
+}
+function upsertList(l){
+  if(editingId){LISTS=LISTS.map(function(x){return x.id===editingId?l:x})}else LISTS.unshift(l);
+  editingId=null;saveAll();openList(l);
+}
+function saveUrlList(){
+  var name=$('f-name').value.trim()||'Mi lista',url=$('f-url').value.trim();
+  if(!/^https?:\/\//i.test(url)){toast('Pega una dirección válida que empiece por http');return}
+  if(!warnHttp(url))return;
+  upsertList({id:editingId||('l'+Date.now()),name:name,type:'url',url:url});
+}
+function saveXtream(){
+  var name=$('f-name').value.trim()||'Mi cuenta',server=$('f-server').value.trim(),
+      user=$('f-user').value.trim(),pass=$('f-pass').value;
+  var old=editingId?LISTS.filter(function(x){return x.id===editingId})[0]:null;
+  if(!/^https?:\/\//i.test(server)){toast('Pega el servidor completo, con http:// o https://');return}
+  if(!user){toast('Falta el usuario');return}
+  if(!pass&&!(old&&old.passEnc)){toast('Falta la contraseña');return}
+  if(!warnHttp(server))return;
+  upsertList({id:editingId||('l'+Date.now()),name:name,type:'xtream',server:server,user:user,
+    passEnc:pass?cifrar(pass):old.passEnc});
+}
+function saveFileList(){
+  var name=$('f-name').value.trim()||'Lista de archivo',f=$('f-file').files[0];
+  if(!f){toast('Elige primero el archivo');return}
+  var r=new FileReader();
+  r.onload=function(){upsertList({id:editingId||('l'+Date.now()),name:name,type:'file',content:String(r.result||'')})};
+  r.readAsText(f);
+}
+function openAce(){
+  var u=$('f-ace').value.trim();
+  if(!/^acestream:\/\//i.test(u)){toast('Pega un enlace que empiece por acestream://');return}
+  if(!abrirFuera(u))toast('No se ha podido abrir AceStream');
+}
+function editList(id){
+  var l=LISTS.filter(function(x){return x.id===id})[0];if(!l)return;
+  editingId=id;addTab=l.type==='file'?'file':l.type;go('add');
+}
+
+/* ---------- canales ---------- */
+function showChannels(name,channels){
+  curListName=name;curChannels=channels;curCat='Todos';curQuery='';shown=240;screen='channels';renderChannels();
+}
+function cats(){
+  var seen={},out=['⭐ Favoritos','🕘 Recientes','Todos'];
+  curChannels.forEach(function(c){if(c.group&&!seen[c.group]){seen[c.group]=1;out.push(c.group)}});
+  return out;
+}
+function filtered(){
+  var base=curCat==='⭐ Favoritos'?FAVS:(curCat==='🕘 Recientes'?RECS:
+    curCat==='Todos'?curChannels:curChannels.filter(function(c){return c.group===curCat}));
+  if(curQuery){var q=curQuery.toLowerCase();base=base.filter(function(c){return c.name.toLowerCase().indexOf(q)>=0})}
+  return base;
+}
+function renderChannels(){
+  var list=filtered();
+  var h='<div class="topbar"><button class="back" onclick="go(\'lists\')">⬅ Listas</button>'
+    +'<h1 style="margin:0">'+esc(curListName)+'</h1><span class="badge">'+curChannels.length+' canales</span>'
+    +(TVCONN?'<span class="badge ok">📺 TV conectada</span>':'')+'</div>'
+    +'<p class="help">Toca un canal para verlo a pantalla completa. La estrella ⭐ lo guarda en favoritos'
+    +(TVCONN?', y dentro del canal tienes «Enviar a la TV».':'.')+'</p>'
+    +'<input id="q" placeholder="🔎 Buscar canal…" value="'+esc(curQuery)+'" oninput="curQuery=this.value;shown=240;renderGrid()">'
+    +'<div class="chips">'+cats().map(function(c){
+        return '<button class="chip'+(c===curCat?' on':'')+'" onclick="curCat=this.dataset.c;shown=240;renderChannels()" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join('')
+    +'</div><div id="gridwrap"></div>';
+  $('app').innerHTML=h;renderGrid();
+}
+function renderGrid(){
+  var list=filtered(),w=$('gridwrap');if(!w)return;
+  if(!list.length){
+    w.innerHTML='<div class="card">'+(curCat==='⭐ Favoritos'?'Todavía no tienes favoritos. Toca la estrella de un canal para guardarlo aquí.'
+      :curCat==='🕘 Recientes'?'Todavía no has visto ningún canal.':'Ningún canal coincide con la búsqueda.')+'</div>';return;
+  }
+  var slice=list.slice(0,shown);
+  var h='<div class="grid">'+slice.map(function(c,i){
+    return '<div class="chan" role="button" tabindex="0" onclick="playFromList('+i+')" onkeydown="if(event.key===\'Enter\')playFromList('+i+')">'
+      +(c.logo?'<img loading="lazy" src="'+esc(c.logo)+'" onerror="this.style.display=\'none\'" alt="">':'')
+      +'<div class="nm">'+esc(c.name)+'</div><div class="grp">'+esc(c.group||'')+'</div>'
+      +'<button class="star'+(isFav(c.url)?' on':'')+'" title="Favorito" onclick="event.stopPropagation();toggleFav(filtered()['+i+']);renderGrid()">'+(isFav(c.url)?'★':'☆')+'</button></div>';
+  }).join('')+'</div>';
+  if(list.length>shown)h+='<p style="text-align:center"><button class="btn primary" onclick="shown+=240;renderGrid()">Mostrar más ('+(list.length-shown)+' restantes)</button></p>';
+  w.innerHTML=h;
+}
+function playFromList(i){playList=filtered();playIdx=i;playChannel(playList[i])}
+
+/* ---------- reproductor ---------- */
+var hls=null,curPlay=null;
+function playChannel(c){if(!c)return;curPlay=c;addRec(c);startPlay(c.url,c.name)}
+function startPlay(url,name){
+  $('player').classList.remove('hidden');
+  $('ptitle').textContent=name||'Reproduciendo';
+  $('perr').classList.add('hidden');
+  $('ptotv').classList.toggle('hidden',!TVCONN);
+  updateFavBtn();
+  if(IS_APP)AndroidDD.pantallaCompleta(true);
+  var v=$('vid');
+  if(hls){try{hls.destroy()}catch(e){}hls=null}
+  v.removeAttribute('src');v.load();
+  if(/^acestream:\/\//i.test(url)){closePlayer();openAceUrl(url);return}
+  var isHls=/\.m3u8(\?|#|$)/i.test(url);
+  if(isHls&&window.Hls&&Hls.isSupported()){
+    hls=new Hls({maxBufferLength:30});
+    hls.loadSource(url);hls.attachMedia(v);
+    hls.on(Hls.Events.MANIFEST_PARSED,function(){v.play().catch(function(){})});
+    hls.on(Hls.Events.ERROR,function(ev,d){
+      if(d&&d.fatal){
+        if(d.type===Hls.ErrorTypes.NETWORK_ERROR){hls.startLoad()}
+        else if(d.type===Hls.ErrorTypes.MEDIA_ERROR){hls.recoverMediaError()}
+        else playerError('Este canal no ha podido reproducirse aquí. Puede estar caído o protegido. Prueba «Abrir fuera» o otro canal.');
+      }});
+  }else{
+    v.src=url;v.play().catch(function(){});
+  }
+  v.onerror=function(){playerError('Este canal no ha podido reproducirse aquí. Puede estar caído o protegido. Prueba «Abrir fuera» o otro canal.')};
+}
+function playerError(m){var e=$('perr');e.textContent='⚠️ '+m;e.classList.remove('hidden')}
+function updateFavBtn(){$('pfav').textContent=curPlay&&isFav(curPlay.url)?'★ Favorito':'☆ Favorito'}
+function closePlayer(){
+  var v=$('vid');v.pause();v.removeAttribute('src');v.load();
+  if(hls){try{hls.destroy()}catch(e){}hls=null}
+  $('player').classList.add('hidden');
+  if(IS_APP)AndroidDD.pantallaCompleta(false);
+}
+function openAceUrl(u){
+  if(!abrirFuera(u)){toast('Instala AceStream para ver este enlace')}
+}
+$('pclose').onclick=closePlayer;
+$('pprev').onclick=function(){if(playList.length){playIdx=(playIdx-1+playList.length)%playList.length;playChannel(playList[playIdx])}};
+$('pnext').onclick=function(){if(playList.length){playIdx=(playIdx+1)%playList.length;playChannel(playList[playIdx])}};
+$('pfav').onclick=function(){if(curPlay){toggleFav(curPlay);updateFavBtn()}};
+$('pext').onclick=function(){if(curPlay&&!abrirFuera(curPlay.url))toast('No hay otra aplicación para abrirlo')};
+$('ptotv').onclick=function(){if(curPlay)sendToTv('/play',{u:curPlay.url,n:curPlay.name},'📺 Enviado a la TV: '+curPlay.name)};
+
+/* ---------- Ver enlace ---------- */
+function renderLink(){
+  $('app').innerHTML=topbar('Ver enlace','Pega el enlace de cualquier página de directos o de vídeo. Busco dentro los enlaces que reproducen y te los enseño para elegir; al tocar uno se ve a pantalla completa, sin la publicidad de la página.')
+  +'<div class="card"><label>Enlace de la página</label>'
+  +'<input id="link-url" inputmode="url" placeholder="https://…">'
+  +'<p class="mut">También vale pegar directamente un enlace de vídeo (.m3u8, .mp4…): se reproduce tal cual. '
+  +(IS_APP?'Algunas páginas esconden o protegen su vídeo y no dejarán sacarlo; si pasa, te lo diré claro.'
+          :'En la versión web, muchas páginas bloquean que el navegador las lea por dentro (CORS); en la app de Android funciona mejor.')+'</p>'
+  +'<button class="btn primary" onclick="scanLink()">🔎 Buscar vídeos dentro</button>'
+  +'<button class="btn" onclick="pasteLink()">📋 Pegar del portapapeles</button>'
+  +'<div id="link-out"></div></div>';
+}
+function pasteLink(){
+  if(navigator.clipboard&&navigator.clipboard.readText){
+    navigator.clipboard.readText().then(function(t){if(t)$('link-url').value=t.trim();else toast('El portapapeles está vacío')})
+    .catch(function(){toast('Mantén pulsado en la caja y elige Pegar')});
+  }else toast('Mantén pulsado en la caja y elige Pegar');
+}
+function extractStreams(html,base){
+  var found={},out=[];
+  function add(u,kind){
+    if(!u)return;
+    u=u.replace(/\\u0026/g,'&').replace(/\\\//g,'/').replace(/&amp;/g,'&').trim();
+    try{u=new URL(u,base).href}catch(e){return}
+    if(found[u])return;found[u]=1;out.push({url:u,kind:kind});
+  }
+  var m,re=/https?:\/\/[^\s"'<>\\)]+?\.(?:m3u8|mpd|mp4|mkv|mov|webm)(?:\?[^\s"'<>\\)]*)?/gi;
+  while((m=re.exec(html)))add(m[0],'Vídeo directo');
+  re=/(?:src|data-src|file|source)\s*[:=]\s*["']([^"']+\.(?:m3u8|mpd|mp4)(?:\?[^"']*)?)["']/gi;
+  while((m=re.exec(html)))add(m[1],'Vídeo directo');
+  re=/acestream:\/\/[a-f0-9]{40}/gi;
+  while((m=re.exec(html)))add(m[0],'AceStream');
+  return out;
+}
+function extractIframes(html,base){
+  var out=[],m,re=/<iframe[^>]+src=["']([^"']+)["']/gi;
+  while((m=re.exec(html))){
+    try{var u=new URL(m[1].replace(/&amp;/g,'&'),base).href;
+      if(out.indexOf(u)<0&&!/ads|doubleclick|facebook|twitter|youtube\.com\/embed/i.test(u))out.push(u)}catch(e){}
+  }
+  return out.slice(0,5);
+}
+function scanLink(){
+  var url=$('link-url').value.trim(),out=$('link-out');
+  if(!/^https?:\/\//i.test(url)&&!/^acestream:\/\//i.test(url)){toast('Pega un enlace válido');return}
+  if(isStreamUrl(url)){playList=[{name:'Enlace directo',url:url,group:'Ver enlace',logo:''}];playIdx=0;playChannel(playList[0]);return}
+  out.innerHTML='<p><span class="spin"></span> Entrando en la página y buscando vídeos…</p>';
+  fetchText(url).then(function(html){
+    var cands=extractStreams(html,url);
+    var frames=extractIframes(html,url);
+    var jobs=frames.map(function(f){
+      return fetchText(f).then(function(h2){
+        extractStreams(h2,f).forEach(function(c){
+          if(!cands.some(function(x){return x.url===c.url}))cands.push(c)});
+      }).catch(function(){});
+    });
+    return Promise.all(jobs).then(function(){showCands(cands,frames,url)});
+  }).catch(function(e){
+    out.innerHTML='<p class="mut">⚠️ No he podido entrar en esa página ('+esc(e.message)+'). '
+      +(IS_APP?'Puede que bloquee el acceso. Prueba a abrirla fuera:':'En la web esto pasa mucho por el bloqueo CORS del navegador; en la app de Android suele funcionar.')
+      +'</p><button class="btn" onclick="abrirFuera(document.getElementById(\'link-url\').value.trim())">Abrir la página fuera</button>';
+  });
+}
+function showCands(cands,frames,pageUrl){
+  var out=$('link-out');
+  if(!cands.length){
+    out.innerHTML='<p class="mut">No he encontrado enlaces de vídeo dentro de esa página. Puede que el vídeo se cargue protegido o con un sistema que no deja sacarlo.</p>'
+      +(frames.length?'<p class="mut">Sí hay reproductores incrustados: puedes intentar verlos dentro de la app.</p>'
+        +frames.map(function(f,i){return '<button class="cand" onclick="playEmbed(\''+esc(f)+'\')">▶ Reproductor incrustado '+(i+1)+'<br><span class="mut">'+esc(f)+'</span></button>'}).join(''):'')
+      +'<button class="btn" onclick="abrirFuera(\''+esc(pageUrl)+'\')">Abrir la página fuera</button>';
+    return;
+  }
+  window.__cands=cands;
+  out.innerHTML='<p><b>He encontrado '+cands.length+' enlace'+(cands.length>1?'s':'')+' de vídeo.</b> Toca uno para verlo a pantalla completa'
+    +(TVCONN?', o mándalo a la tele con 📺':'')+':</p>'
+    +cands.map(function(c,i){
+      return '<div class="listitem"><button class="cand grow" onclick="playCand('+i+')">▶ '+esc(c.kind)+' '+(i+1)+'<br><span class="mut">'+esc(c.url)+'</span></button>'
+        +(TVCONN?'<button class="btn gold" onclick="sendCandToTv('+i+')">📺 A la TV</button>':'')+'</div>';
+    }).join('');
+}
+function playCand(i){var c=window.__cands[i];playList=[{name:'Vídeo del enlace',url:c.url,group:'Ver enlace',logo:''}];playIdx=0;playChannel(playList[0])}
+function sendCandToTv(i){var c=window.__cands[i];sendToTv('/play',{u:c.url,n:'Vídeo del enlace'},'📺 Enviado a la TV')}
+function playEmbed(u){
+  $('player').classList.remove('hidden');$('ptitle').textContent='Reproductor de la página';
+  $('perr').classList.add('hidden');curPlay={name:'Reproductor de la página',url:u,group:'',logo:''};
+  var v=$('vid');v.removeAttribute('src');
+  var old=$('embedframe');if(old)old.remove();
+  var f=document.createElement('iframe');f.id='embedframe';f.src=u;
+  f.setAttribute('allowfullscreen','');f.setAttribute('allow','autoplay; fullscreen; encrypted-media');
+  f.style.cssText='flex:1;width:100%;border:0;background:#000';
+  v.style.display='none';$('player').insertBefore(f,$('perr'));
+  if(IS_APP)AndroidDD.pantallaCompleta(true);
+}
+var _closePlayer=closePlayer;
+closePlayer=function(){var f=$('embedframe');if(f)f.remove();$('vid').style.display='';_closePlayer()};
+$('pclose').onclick=closePlayer;
+
+/* ---------- STRM ---------- */
+function renderStrm(){
+  $('app').innerHTML=topbar('STRM','Un archivo .strm es un papelito con un enlace de vídeo dentro. Pega aquí ese enlace, o abre el archivo, y se reproduce a pantalla completa.')
+  +'<div class="card"><label>Enlace del .strm</label><input id="strm-url" inputmode="url" placeholder="https://…/canal.m3u8">'
+  +'<button class="btn primary" onclick="playStrm()">▶ Reproducir</button>'
+  +(TVCONN?'<button class="btn gold" onclick="sendStrmToTv()">📺 Enviar a la TV</button>':'')
+  +'<label>O abre un archivo .strm</label><input id="strm-file" type="file" accept=".strm,.txt,text/plain" onchange="openStrmFile(this)">'
+  +'</div>';
+}
+function playStrm(){
+  var u=$('strm-url').value.trim();
+  if(!u){toast('Pega primero el enlace');return}
+  playList=[{name:'STRM',url:u,group:'STRM',logo:''}];playIdx=0;playChannel(playList[0]);
+}
+function sendStrmToTv(){
+  var u=$('strm-url').value.trim();if(!u){toast('Pega primero el enlace');return}
+  sendToTv('/play',{u:u,n:'STRM'},'📺 Enviado a la TV');
+}
+function openStrmFile(inp){
+  var f=inp.files[0];if(!f)return;
+  var r=new FileReader();
+  r.onload=function(){
+    var line=String(r.result||'').split(/\r?\n/).map(function(s){return s.trim()}).filter(Boolean)[0]||'';
+    if(line){$('strm-url').value=line;playStrm()}else toast('El archivo está vacío');
+  };
+  r.readAsText(f);
+}
+
+/* ---------- Conectar móvil y TV ---------- */
+var TV_PORT=8734, tvServerOn=false, tvCode='';
+function tvBase(){return TVCONN?'http://'+TVCONN.ip+':'+TVCONN.port:''}
+function sendToTv(route,params,okMsg){
+  if(!TVCONN){toast('Primero conecta con la TV en «Conectar con TV»');go('tv');return}
+  var qs='k='+encodeURIComponent(TVCONN.code);
+  Object.keys(params||{}).forEach(function(k){qs+='&'+k+'='+encodeURIComponent(params[k])});
+  var done=function(ok){toast(ok?(okMsg||'📺 Hecho en la TV'):'⚠️ La TV no responde. Revisa que esté encendida, con DD IPTV abierto y en la misma Wi-Fi.')};
+  if(IS_APP){
+    var id='t'+(++fetchSeq);
+    fetchWait[id]={res:function(){done(true)},rej:function(){done(false)}};
+    AndroidDD.enviarATv(id,tvBase(),route+'?'+qs);
+  }else{
+    fetch(tvBase()+route+'?'+qs,{mode:'no-cors'}).then(function(){done(true)}).catch(function(){done(false)});
+  }
+}
+function sendListToTv(url,name){sendToTv('/list',{u:url,n:name},'📺 Lista enviada a la TV: '+name)}
+function renderTv(){
+  var h=topbar('Conectar con TV','Lo que pongas en el móvil se verá en la tele, a pantalla completa. Solo hay que conectarlos una vez.');
+  h+='<div class="card"><b>📋 Cómo se conecta, paso a paso</b>'
+    +'<ol class="steps">'
+    +'<li><b>En la tele:</b> instala DD IPTV en la TV (o en el Fire TV / Android TV), ábrela y entra en <b>«Conectar con TV» → «Soy la TV»</b>. Saldrá un código QR grande, una dirección y un código de 4 números. Déjala en esa pantalla.</li>'
+    +'<li><b>En el móvil:</b> abre DD IPTV, entra en <b>«Conectar con TV» → «Soy el móvil»</b> y escanea el QR de la tele con la cámara del móvil, o escribe a mano la dirección y el código que salen en la tele.</li>'
+    +'<li><b>Comprueba:</b> pulsa «Probar conexión». Si la tele responde, ya están conectados y se queda guardado para la próxima vez.</li>'
+    +'<li><b>Para mandar un canal:</b> abre cualquier lista, toca un canal y pulsa <b>«📺 Enviar a la TV»</b>. También puedes mandar una lista entera desde «Mis listas» o un enlace desde «Ver enlace».</li>'
+    +'<li><b>Para controlar la tele</b> sin levantarte: aquí abajo tienes pausa, seguir, parar y canal anterior/siguiente.</li>'
+    +'</ol>'
+    +'<p class="mut">⚠️ Importante: el móvil y la tele tienen que estar en la <b>misma Wi-Fi</b> de casa. La tele debe tener DD IPTV abierto para recibir.</p></div>';
+  if(!IS_APP){
+    h+='<div class="card"><b>🍎 Estás en la versión web</b><p class="mut">La tele necesita la aplicación de Android para recibir (la web no puede hacer de TV). Desde el iPhone puedes intentar mandar a una tele con la app instalada, pero Safari a veces bloquea hablar con aparatos de la red de casa. Si no responde, usa el móvil Android para mandar.</p></div>';
+  }
+  h+='<div class="row2">'
+    +'<button class="big" onclick="tvAsTv()">📺 SOY LA TV<small>Muestra el QR y el código para que el móvil se conecte</small></button>'
+    +'<button class="big" onclick="tvAsPhone()">📱 SOY EL MÓVIL<small>Escribe la dirección y el código de la tele</small></button></div>'
+    +'<div id="tv-zone"></div>';
+  if(TVCONN){
+    h+='<div class="card"><b>✅ Tele conectada</b> <span class="badge ok">'+esc(TVCONN.ip)+'</span>'
+      +'<p class="mut">Mando a distancia de la tele:</p>'
+      +'<button class="btn" onclick="sendToTv(\'/cmd\',{c:\'pause\'},\'⏸ Pausa en la TV\')">⏸ Pausa</button>'
+      +'<button class="btn" onclick="sendToTv(\'/cmd\',{c:\'play\'},\'▶ Sigue en la TV\')">▶ Seguir</button>'
+      +'<button class="btn" onclick="sendToTv(\'/cmd\',{c:\'prev\'},\'⏮ Canal anterior\')">⏮ Canal anterior</button>'
+      +'<button class="btn" onclick="sendToTv(\'/cmd\',{c:\'next\'},\'⏭ Canal siguiente\')">⏭ Canal siguiente</button>'
+      +'<button class="btn" onclick="sendToTv(\'/cmd\',{c:\'stop\'},\'⏹ Parado en la TV\')">⏹ Parar</button>'
+      +'<p class="mut">Si cambias de tele o de Wi-Fi, vuelve a conectar:</p>'
+      +'<button class="btn" onclick="TVCONN=null;saveAll();renderTv()">Desconectar esta tele</button></div>';
+  }
+  $('app').innerHTML=h;
+}
+function tvAsTv(){
+  var z=$('tv-zone');
+  if(!IS_APP){z.innerHTML='<div class="card"><b>La web no puede hacer de TV.</b><p class="mut">Instala la aplicación DD IPTV de Android en la tele y pulsa allí «Soy la TV».</p></div>';return}
+  tvCode=String(Math.floor(1000+Math.random()*9000));
+  var ip=AndroidDD.iniciarServidorTv(TV_PORT,tvCode);
+  tvServerOn=true;
+  var link='ddiptv://connect?ip='+encodeURIComponent(ip)+'&port='+TV_PORT+'&code='+tvCode;
+  z.innerHTML='<div class="card qrbox"><b>📺 Esta es la tele. Deja esta pantalla abierta.</b>'
+    +'<p class="mut">Con el móvil, escanea este código QR con la cámara:</p>'
+    +'<canvas id="qr" width="280" height="280"></canvas>'
+    +'<p class="mut">O escribe a mano en el móvil, en «Soy el móvil»:</p>'
+    +'<div class="ip">'+esc(ip||'Sin Wi-Fi')+'</div>'
+    +'<div class="code">'+tvCode+'</div>'
+    +'<p class="mut" id="tv-wait">⏳ Esperando a que el móvil mande algo… Cuando lo haga, se verá aquí a pantalla completa.</p>'
+    +'<button class="btn" onclick="stopTvServer()">Dejar de esperar</button></div>';
+  if(window.QRCodeLib&&ip){
+    QRCodeLib.toCanvas($('qr'),link,{width:280,margin:1},function(){});
+  }
+  if(!ip)toast('⚠️ La tele no parece estar en la Wi-Fi');
+}
+function stopTvServer(){
+  if(IS_APP)AndroidDD.pararServidorTv();
+  tvServerOn=false;renderTv();
+}
+function tvAsPhone(prefill){
+  var z=$('tv-zone');
+  z.innerHTML='<div class="card"><b>📱 Este es el móvil</b>'
+    +'<p class="mut">Mira la tele: en su pantalla «Soy la TV» salen una dirección y un código de 4 números. Escríbelos aquí. También puedes escanear su QR con la cámara del móvil y se rellenará solo.</p>'
+    +'<label>Dirección de la tele</label><input id="tv-ip" inputmode="decimal" placeholder="Ej.: 192.168.1.50" value="'+esc(prefill&&prefill.ip||TVCONN&&TVCONN.ip||'')+'">'
+    +'<label>Código de 4 números</label><input id="tv-code" inputmode="numeric" maxlength="4" placeholder="Ej.: 1234" value="'+esc(prefill&&prefill.code||'')+'">'
+    +'<button class="btn primary" onclick="connectPhone()">🔗 Conectar y probar</button>'
+    +'<div id="tv-test"></div></div>';
+}
+function connectPhone(){
+  var ip=$('tv-ip').value.trim(),code=$('tv-code').value.trim();
+  if(!ip||code.length<4){toast('Escribe la dirección y el código de la tele');return}
+  TVCONN={ip:ip,port:TV_PORT,code:code};saveAll();
+  $('tv-test').innerHTML='<p><span class="spin"></span> Probando con la tele…</p>';
+  var id='t'+(++fetchSeq);
+  var ok=function(){renderTv();toast('✅ Conectado con la TV. Ya puedes enviar canales con 📺')};
+  var bad=function(){$('tv-test').innerHTML='<p class="mut">⚠️ La tele no responde. Revisa: tele encendida con DD IPTV en la pantalla «Soy la TV», misma Wi-Fi, y dirección y código bien copiados.</p>'};
+  if(IS_APP){fetchWait[id]={res:ok,rej:bad};AndroidDD.enviarATv(id,tvBase(),'/ping?k='+encodeURIComponent(code))}
+  else fetch(tvBase()+'/ping?k='+encodeURIComponent(code),{mode:'no-cors'}).then(ok).catch(bad);
+}
+/* órdenes que llegan a la TV desde el móvil */
+window.__tvCmd=function(b64){
+  var c;try{c=JSON.parse(b64d(b64))}catch(e){return}
+  var w=$('tv-wait');if(w)w.textContent='✅ El móvil está conectado y mandando.';
+  if(c.route==='/play'&&c.u){
+    playList=[{name:c.n||'Desde el móvil',url:c.u,group:'Móvil',logo:''}];playIdx=0;
+    playChannel(playList[0]);toast('📺 Desde el móvil: '+(c.n||''));
+  }else if(c.route==='/list'&&c.u){
+    closePlayer();loading('Recibiendo lista desde el móvil…');
+    fetchText(c.u).then(function(t){var ch=parseM3U(t);
+      if(ch.length)showChannels(c.n||'Lista del móvil',ch);else toast('La lista recibida está vacía');
+    }).catch(function(e){toast('No se ha podido cargar la lista: '+e.message);go('home')});
+  }else if(c.route==='/cmd'){
+    var v=$('vid');
+    if(c.c==='pause')v.pause();
+    else if(c.c==='play')v.play().catch(function(){});
+    else if(c.c==='stop')closePlayer();
+    else if(c.c==='next')$('pnext').click();
+    else if(c.c==='prev')$('pprev').click();
+  }
+};
+/* enlaces que llegan de fuera: siempre pedir confirmación */
+window.__intent=function(b64){
+  var j;try{j=JSON.parse(b64d(b64))}catch(e){return}
+  var u=j.url||'';
+  if(u.indexOf('ddiptv://connect')===0){
+    var q={};u.split('?')[1].split('&').forEach(function(kv){var p=kv.split('=');q[p[0]]=decodeURIComponent(p[1]||'')});
+    go('tv');tvAsPhone({ip:q.ip,code:q.code});
+    toast('Datos de la tele recibidos: pulsa «Conectar y probar»');
+    return;
+  }
+  if(u.indexOf('ddiptv://addlist')===0){
+    var m=u.match(/[?&]url=([^&]+)/);var listUrl=m?decodeURIComponent(m[1]):'';
+    if(listUrl&&confirm('Te han mandado una lista para añadir:\n\n'+listUrl+'\n\n¿La guardo en Mis listas?')){
+      LISTS.unshift({id:'l'+Date.now(),name:'Lista recibida',type:'url',url:listUrl});saveAll();go('lists');
+    }
+    return;
+  }
+  if(/\.(m3u8?|strm)(\?|#|$)/i.test(u)||/mpegurl/i.test(u)){
+    if(confirm('Te han mandado este enlace:\n\n'+u+'\n\n¿Lo abro?')){
+      if(/\.strm/i.test(u)){go('strm');$('strm-url').value=u;playStrm()}
+      else{loading('Abriendo enlace…');fetchText(u).then(function(t){
+        var ch=parseM3U(t);
+        if(ch.length>1)showChannels('Enlace recibido',ch);
+        else{playList=[{name:'Enlace recibido',url:u,group:'',logo:''}];playIdx=0;playChannel(playList[0])}
+      }).catch(function(){playList=[{name:'Enlace recibido',url:u,group:'',logo:''}];playIdx=0;playChannel(playList[0])})}
+    }
+  }
+};
+render();
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('sw.js').catch(function(){})}
+</script>
+</body></html>

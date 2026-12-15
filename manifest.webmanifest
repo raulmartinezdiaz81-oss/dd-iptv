@@ -1,0 +1,19 @@
+{
+  "name": "DD IPTV",
+  "short_name": "DD IPTV",
+  "description": "Reproductor IPTV: listas M3U, Xtream, TDT y ver enlaces",
+  "lang": "es",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#101012",
+  "theme_color": "#101012",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

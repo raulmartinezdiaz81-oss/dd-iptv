@@ -3,12 +3,40 @@
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2.TV" tvg-name="La 2" tvg-logo="https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg" group-title="Nacionales",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+#EXTINF:-1 tvg-id="Antena3.TV" tvg-name="Antena 3" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/mobile/commons/images/channels_2025/sombreado/Antena3.png" group-title="Nacionales",Antena 3
+https://www.atresplayer.com/directos/antena3/
+#EXTINF:-1 tvg-id="Cuatro.TV" tvg-name="Cuatro" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNTNhNDc5MjA0Y2QxYjkwYy9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQ3VhdHJvLnBuZw/single/200/200?r=" group-title="Nacionales",Cuatro
+https://www.mediasetinfinity.es/directo/cuatro/
+#EXTINF:-1 tvg-id="Telecinco.TV" tvg-name="Telecinco" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r=" group-title="Nacionales",Telecinco
+https://www.mediasetinfinity.es/directo/telecinco/
+#EXTINF:-1 tvg-id="LaSexta.TV" tvg-name="laSexta" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/mobile/commons/images/channels_renew/sombreado/LaSexta.png" group-title="Nacionales",laSexta
+https://www.atresplayer.com/directos/lasexta/
+#EXTINF:-1 tvg-id="Laseptima.TV" tvg-name="La Séptima" tvg-logo="https://yt3.googleusercontent.com/wDH-SZ31CmWuUazHad3barHNX8Dy3BT9-_0-8_JXOW-NSpzOmBCDwUeDnm2Wj_3Gxky-lQ-9uA=s160-c-k-c0x00ffffff-no-rj" group-title="Nacionales",La Séptima
+https://www.youtube.com/@La_Septima_TV/live
+#EXTINF:-1 tvg-id="Neox.TV" tvg-name="Neox" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/mobile/commons/images/channels_renew/sombreado/Neox.png" group-title="Nacionales",Neox
+https://www.atresplayer.com/directos/neox/
+#EXTINF:-1 tvg-id="Nova.TV" tvg-name="Nova" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/mobile/commons/images/channels_renew/sombreado/Nova.png" group-title="Nacionales",Nova
+https://www.atresplayer.com/directos/nova/
+#EXTINF:-1 tvg-id="Mega.TV" tvg-name="Mega" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/mobile/commons/images/channels_renew/sombreado/Mega.png" group-title="Nacionales",Mega
+https://www.atresplayer.com/directos/mega/
+#EXTINF:-1 tvg-id="Atreseries.TV" tvg-name="Atreseries" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/mobile/commons/images/channels_renew/sombreado/A3S.png" group-title="Nacionales",Atreseries
+https://www.atresplayer.com/directos/atreseries/
+#EXTINF:-1 tvg-id="FDF.TV" tvg-name="FDF" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2UwZGFlYWVhMjNjZTg3NC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tRkRGLnBuZw/single/200/200?r=" group-title="Nacionales",FDF
+https://www.mediasetinfinity.es/directo/fdf/
+#EXTINF:-1 tvg-id="Energy.TV" tvg-name="Energy" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNmZhNDRmMzhhODViNTY5Ny9vcmlnaW5hbC9DaGFubmVsX2xvZ28tRW5lcmd5LnBuZw/single/200/200?r=" group-title="Nacionales",Energy
+https://www.mediasetinfinity.es/directo/energy/
+#EXTINF:-1 tvg-id="Divinity.TV" tvg-name="Divinity" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vMmQxNzFhZjMyMTk4YTI4Yi9vcmlnaW5hbC9DaGFubmVsX2xvZ28tRGl2aW5pdHkucG5n/single/200/200?r=" group-title="Nacionales",Divinity
+https://www.mediasetinfinity.es/directo/divinity/
+#EXTINF:-1 tvg-id="Bemad.TV" tvg-name="Be Mad" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r=" group-title="Nacionales",Be Mad
+https://www.mediasetinfinity.es/directo/bemad/
 #EXTINF:-1 tvg-id="Squirrel.TV" tvg-name="Squirrel" tvg-logo="https://squirreltv.es/img/ico/logo-bom.svg" group-title="Nacionales",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="SquirrelDos.TV" tvg-name="Squirrel Dos" tvg-logo="https://squirrel2.tv/img/ico/logo-bom.svg" group-title="Nacionales",Squirrel Dos
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="BOM.TV" tvg-name="BOM Cine" tvg-logo="https://bomcine.com/img/ico/logo-bom.svg" group-title="Nacionales",BOM Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 tvg-id="DMax.TV" tvg-name="DMAX" tvg-logo="https://graph.facebook.com/DMAXes/picture?width=200&height=200" group-title="Nacionales",DMAX
+https://public.aurora.enhanced.live/playback/v3/
 #EXTINF:-1 tvg-id="13.TV" tvg-name="TRECE" tvg-logo="https://graph.facebook.com/TRECEtves/picture?width=200&height=200" group-title="Nacionales",TRECE
 https://live-edge-eu-1.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/liveld/index.m3u8
 #EXTINF:-1 tvg-id="ElToroTV.TV" tvg-name="El Toro TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-title="Nacionales",El Toro TV
@@ -17,6 +45,30 @@ https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 https://ztnr.rtve.es/ztnr/6688753.m3u8
 #EXTINF:-1 tvg-id="24Horas.TV" tvg-name="24h" tvg-logo="https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-24-horas_nac.svg" group-title="Informativos;Nacionales",24h
 https://ztnr.rtve.es/ztnr/1694255.m3u8
+#EXTINF:-1 tvg-id="Euronews.TV" tvg-name="Euronews" tvg-logo="https://graph.facebook.com/es.euronews/picture?width=200&height=200" group-title="Informativos",Euronews
+https://www.youtube.com/channel/UCyoGb3SMlTlB8CLGVH4c8Rw/live
+#EXTINF:-1 tvg-id="SkyNews.TV" tvg-name="Sky News" tvg-logo="https://yt3.googleusercontent.com/dGnkztdrLtXRlzkdqReeL-NES2761xxmNVcJhGKqFpR0vQBoP9XaxnXF95FDpwrjyFr2iJvV8Es=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",Sky News
+https://www.youtube.com/@SkyNews/live
+#EXTINF:-1 tvg-id="GBNews.TV" tvg-name="GB News" tvg-logo="https://yt3.googleusercontent.com/8hySIA7Ed6amMiAHJVNsG9oph0zoSlCAffYTmINH3gXJ8vvcToB_xh7uIlKSHA9fBEae3e_yl6I=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",GB News
+https://www.youtube.com/@GBNewsOnline/live
+#EXTINF:-1 tvg-id="CGTNEurope.TV" tvg-name="CGTN Europe" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m72n4fRBXMnz-Q8YYhrzAUhNf_O1bAK1NbikOPVNT_RY4Z=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",CGTN Europe
+https://www.youtube.com/@CGTNEurope/live
+#EXTINF:-1 tvg-id="ABCNews.TV" tvg-name="ABC News" tvg-logo="https://yt3.googleusercontent.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",ABC News
+https://www.youtube.com/@ABCNews/live
+#EXTINF:-1 tvg-id="America.TV" tvg-name="América TV" tvg-logo="https://yt3.googleusercontent.com/vIYh4fJ4FiOeD0U8sGUEUZQf3DaK-PME00Ckh7cFf4CRmC3EHopvUsjbgYKhNVkFXURSzltWYQ=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",América TV
+https://www.youtube.com/live/zcWXboTnous
+#EXTINF:-1 tvg-id="Canal26.TV" tvg-name="Canal 26" tvg-logo="https://yt3.googleusercontent.com/iwy544rQZtfKaTCTqIFUSov8vJk3usPK8bqGzR-JdQwSBEBJiGIacr3v7L3t8w9Xq7Ny6E5z=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",Canal 26
+https://www.youtube.com/@canal26/live
+#EXTINF:-1 tvg-id="FRANCEEspañol.TV" tvg-name="FRANCE 24 Español" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kzqAgL2TukPL1ijpuPdoOgU75Av9cdQVf0mahAZSySyA=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",FRANCE 24 Español
+https://www.youtube.com/@France24_es/live
+#EXTINF:-1 tvg-id="FRANCE24.TV" tvg-name="FRANCE 24" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k9aU_SRhYAWJjQ6AO7uzQDZE5mb7gmv4synLrC7hEWGjE=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",FRANCE 24
+https://www.youtube.com/@FRANCE24/live
+#EXTINF:-1 tvg-id="DWEspañol.TV" tvg-name="DW Español" tvg-logo="https://yt3.googleusercontent.com/TOHGshxAMW2Meq-N9EWB3T71en-ziaWoiFYWcjrhxQpOW4Wog3HwrAjDZIeCvj1q9VLPt_YsCA=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",DW Español
+https://www.youtube.com/@dwespanol/live
+#EXTINF:-1 tvg-id="AlJazeera.TV" tvg-name="Al Jazeera" tvg-logo="https://yt3.googleusercontent.com/64ft09GPSveU-gHP_Tj1AQqERJmkA3SiS0ae8tlBuOSLA-QxOa7dtjFEpM3T6yr6pTRYxzrT=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",Al Jazeera
+https://www.youtube.com/live/gCNeDWCI0vo
+#EXTINF:-1 tvg-id="RecordNews.TV" tvg-name="Record News" tvg-logo="https://yt3.googleusercontent.com/HCLS0suaZ1ZqXvIzGsxElF0RKkonHsd7LqMsgJOoJhtHcrj2sS61NYSciv7okzmIQ5Fj9gRyZA=s160-c-k-c0x00ffffff-no-rj" group-title="Informativos",Record News
+https://www.youtube.com/@recordnews/live
 #EXTINF:-1 tvg-id="Negocios.TV" tvg-name="Negocios TV" tvg-logo="https://graph.facebook.com/Negociostele/picture?width=200&height=200" group-title="Informativos",Negocios TV
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
 #EXTINF:-1 tvg-id="TDP.TV" tvg-name="Teledeporte" tvg-logo="https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-teledeporte_nac.svg" group-title="Deportivos",Teledeporte
@@ -37,14 +89,22 @@ https://cdn1.etbon.eus/oc1/index.m3u8
 https://cdn1.etbon.eus/oc2/index.m3u8
 #EXTINF:-1 tvg-id="Vinx TV Asturias" tvg-name="Vinx TV Asturias" tvg-logo="https://graph.facebook.com/VinxTV/picture?width=200&height=200" group-title="Deportivos",Vinx TV Asturias
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#EXTINF:-1 tvg-id="Replay.TV" tvg-name="Replay TV" tvg-logo="https://graph.facebook.com/replaytv/picture?width=200&height=200" group-title="Deportivos",Replay TV
+https://geo.dailymotion.com/video/k5cyQ3rl70nCl7Fhb5W.json?legacy=true&embedder=https%3A%2F%2Fwww.goltelevision.com%2Fen-directo%2Fgol_live&geo=1&player-id=x1k3pa&publisher-id=x3thb6e&locale=es-ES&dmV1st=14499787-df6b-4c81-5927-f9993959faf9&dmTs=905228&is_native_app=0&dmViewId=1juonmvhr2cd4808c75&parallelCalls=1
 #EXTINF:-1 tvg-id="RMTV.TV" tvg-name="Real Madrid TV" tvg-logo="https://graph.facebook.com/RealMadrid/picture?width=200&height=200" group-title="Deportivos",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-id="Betis.TV" tvg-name="Real Betis TV" tvg-logo="https://graph.facebook.com/realbetisbalompie/picture?width=200&height=200" group-title="Deportivos",Real Betis TV
+https://backend.flumotion.com/api/v1/player_site/615/site.js?&asset=991046&v=2.93.3
 #EXTINF:-1 tvg-id="Nautical.TV" tvg-name="Nautical Channel" tvg-logo="https://nauticalchannel.com/img/ico/LOGO%20nautical%20WHITE.svg" group-title="Nacionales",Nautical Channel
 https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="Horse.TV" tvg-name="Horse TV" tvg-logo="https://www.classhorsetv.com/img/ico/logo_horsetv.svg" group-title="Nacionales",Horse TV
 https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="Boing.TV" tvg-name="Boing" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNmZhNmE0YzcyZWQ1ZmQwYi9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQm9pbmcucG5n/single/200/200?r=" group-title="Infantiles",Boing
+https://www.mediasetinfinity.es/directo/boing/
 #EXTINF:-1 tvg-id="Clan.TV" tvg-name="Clan" tvg-logo="https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-clan_nac.svg" group-title="Infantiles",Clan
 https://ztnr.rtve.es/ztnr/5466990.m3u8
+#EXTINF:-1 tvg-id="Kidz.TV" tvg-name="Kidz" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/kidz-logo.svg" group-title="Infantiles",Kidz
+https://www.atresplayer.com/directos/canal-kidz/
 #EXTINF:-1 tvg-id="SX3.TV" tvg-name="SX3" tvg-logo="https://www.3cat.cat/_resources/logos/sx3_W.svg" group-title="Infantiles;Cataluña",SX3
 https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 #EXTINF:-1 tvg-id="Xavarin.TV" tvg-name="TVG Xabarín" tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" group-title="Infantiles;Galicia",TVG Xabarín
@@ -55,6 +115,26 @@ https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mociñ@s.TV" tvg-name="TVG Mociñ@s" tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" group-title="Infantiles;Galicia",TVG Mociñ@s
 https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Flooxer.TV" tvg-name="Flooxer" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/flooxer-logo.svg" group-title="Temáticos A3media",Flooxer
+https://www.atresplayer.com/directos/canal-flooxer/
+#EXTINF:-1 tvg-id="A3P_Multicine.TV" tvg-name="Atresplayer Multicine" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/MULTICINE_BL.svg" group-title="Temáticos A3media",Atresplayer Multicine
+https://www.atresplayer.com/directos/multicine/
+#EXTINF:-1 tvg-id="A3P_Clasicos.TV" tvg-name="Atresplayer Clásicos" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/35aniv.svg" group-title="Temáticos A3media",Atresplayer Clásicos
+https://www.atresplayer.com/directos/clasicos/
+#EXTINF:-1 tvg-id="A3P_Comedia.TV" tvg-name="Atresplayer Comedia" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/COMEDIA_BL.svg" group-title="Temáticos A3media",Atresplayer Comedia
+https://www.atresplayer.com/directos/comedia/
+#EXTINF:-1 tvg-id="A3P_MentesInqui.TV" tvg-name="Atresplayer Mentes Inquietas" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/INQUIETOS_BL.svg" group-title="Temáticos A3media",Atresplayer Mentes Inquietas
+https://www.atresplayer.com/directos/mentes-inquietas/
+#EXTINF:-1 tvg-id="A3P_Hormiguero.TV" tvg-name="El Hormiguero" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/HORMIGUERO_LOGO.svg" group-title="Temáticos A3media",El Hormiguero
+https://www.atresplayer.com/directos/el-hormiguero/
+#EXTINF:-1 tvg-id="A3P_ClubComedia.TV" tvg-name="El club de la comedia" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/CLUB_COMEDIA.svg" group-title="Temáticos A3media",El club de la comedia
+https://www.atresplayer.com/directos/el-club-de-la-comedia/
+#EXTINF:-1 tvg-id="A3P_EqInvestigacion.TV" tvg-name="Equipo de investigación" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/EQUIPO_INVESTIGACION.svg" group-title="Temáticos A3media",Equipo de investigación
+https://www.atresplayer.com/directos/equipo-de-investigacion/
+#EXTINF:-1 tvg-id="A3P_AquiNoHayQ.TV" tvg-name="Aquí no hay quién viva" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/ANHQV.svg" group-title="Temáticos A3media",Aquí no hay quién viva
+https://www.atresplayer.com/directos/aqui-no-hay-quien-viva/
+#EXTINF:-1 tvg-id="A3P_FisicaOQuimica.TV" tvg-name="Física o química" tvg-logo="https://statics.atresmedia.com/atresplayer/assets/web/images/channels/FOQ_LOGO.svg" group-title="Temáticos A3media",Física o química
+https://www.atresplayer.com/directos/foq/
 #EXTINF:-1 tvg-id="RTVE_70.TV" tvg-name="RTVE 70 Aniversario" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplay70anos_nac.svg" group-title="Temáticos RTVE",RTVE 70 Aniversario
 https://ztnr.rtve.es/ztnr/17232941.m3u8
 #EXTINF:-1 tvg-id="RTVE_ElCielo.TV" tvg-name="RTVE Al Cielo con Ella" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplayalcieloconella_nac.svg" group-title="Temáticos RTVE",RTVE Al Cielo con Ella
@@ -73,6 +153,20 @@ https://ztnr.rtve.es/ztnr/16464388.m3u8
 https://ztnr.rtve.es/ztnr/6924117.m3u8
 #EXTINF:-1 tvg-id="RTVE_R3.TV" tvg-name="RTVE Radio 3" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/radio3-webcam_nac.svg" group-title="Temáticos RTVE",RTVE Radio 3
 https://ztnr.rtve.es/ztnr/6982918.m3u8
+#EXTINF:-1 tvg-id="GH24H1.TV" tvg-name="GH 24H 1" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/by%3A854ec626-66b7-4cb9-a144-a19168dafe31%2FProperty-1-GHVIP-1.png/single/0/0?r=290602677" group-title="Temáticos Infinity",GH 24H 1
+https://www.mediasetinfinity.es/directo/gh-24h-1/
+#EXTINF:-1 tvg-id="GH24H2.TV" tvg-name="GH 24H 2" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/by%3A8e952df1-ab12-4385-b6ba-a1f0e5860123%2FProperty-1-GHVIP-2.png/single/0/0?r=321286671" group-title="Temáticos Infinity",GH 24H 2
+https://www.mediasetinfinity.es/directo/gh-24h-2/
+#EXTINF:-1 tvg-id="Mitele_Comedia.TV" tvg-name="Infinity Comedia" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNmFhMmMyNDRhYTUzMmEyNS9vcmlnaW5hbC9DaGFubmVsLWxvZ29fSW5maW5pdHktQ29tZWRpYS5wbmc/single/200/200?r=" group-title="Temáticos Infinity",Infinity Comedia
+https://www.mediasetinfinity.es/directo/mitele-comedia/
+#EXTINF:-1 tvg-id="Mitele_Viajes.TV" tvg-name="Infinity Viajes" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vMTVjMWUyNWJhZjhkNjE4MC9vcmlnaW5hbC9DaGFubmVsLWxvZ29fSW5maW5pdHktVmlhamVzLnBuZw/single/200/200?r=" group-title="Temáticos Infinity",Infinity Viajes
+https://www.mediasetinfinity.es/directo/mitele-viajes/
+#EXTINF:-1 tvg-id="Mitele_Calle.TV" tvg-name="Infinity En la Calle" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vMTA2ZGM0N2JhNmQ1ODMyNy9vcmlnaW5hbC9DaGFubmVsLWxvZ29fSW5maW5pdHktRW4tbGEtY2FsbGUucG5n/single/200/200?r=" group-title="Temáticos Infinity",Infinity En la Calle
+https://www.mediasetinfinity.es/directo/mitele-en-la-calle/
+#EXTINF:-1 tvg-id="Mitele_Series.TV" tvg-name="Infinity Top Series" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vMmE2YTBiNDYzYjI4YTRlL29yaWdpbmFsL0NoYW5uZWwtbG9nb19JbmZpbml0eS1Ub3AtU2VyaWVzLnBuZw/single/200/200?r=" group-title="Temáticos Infinity",Infinity Top Series
+https://www.mediasetinfinity.es/directo/mitele-top-series/
+#EXTINF:-1 tvg-id="mtmad24h.TV" tvg-name="mtmad 24h" tvg-logo="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzU5MTlmNzAyZDlmNjc4OS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tTXRtYWQucG5n/single/200/200?r=" group-title="Temáticos Infinity",mtmad 24h
+https://www.mediasetinfinity.es/directo/mtmad-24h/
 #EXTINF:-1 tvg-id="CanalSurA.TV" tvg-name="Canal Sur Andalucía" tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" group-title="Andalucía",Canal Sur Andalucía
 https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8
 #EXTINF:-1 tvg-id="Canal Sur 2 Accesible" tvg-name="Canal Sur 2 Accesible" tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" group-title="Andalucía",Canal Sur 2 Accesible
@@ -81,6 +175,8 @@ https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AndaluciaTurismo" tvg-name="Andalucía Turismo" tvg-logo="https://graph.facebook.com/CSurTurismo/picture?width=200&height=200" group-title="Andalucía",Andalucía Turismo
 https://stream-us-east-1.getpublica.com/playlist.m3u8?&network_id=12685&live=1
+#EXTINF:-1 tvg-id="CMM.TV" tvg-name="Castilla-La Mancha Media" tvg-logo="https://graph.facebook.com/CMMediaes/picture?width=200&height=200" group-title="Castilla-La Mancha",Castilla-La Mancha Media
+https://player.mangomolo.com/v1/live?id=MjAw&channelid=NDY5&countries=Q0M%3D&filter=DENY&signature=43b34e4677d369a57db6762edf4635d8&language=es
 #EXTINF:-1 tvg-id="TeleToledo.TV" tvg-name="TeleToledo" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mNYt9kXa0LeVGW8NLlSFo87JNIHfY3tYTIBqr2TAXKPA=s160-c-k-c0x00ffffff-no-rj" group-title="Castilla-La Mancha",TeleToledo
 https://stream.castr.com/68147ec7fdaf2e6c44f7af01/live_8d9c6e70a51d11f1b5412581b69d297c/index.m3u8
 #EXTINF:-1 tvg-id="Hellin.TV" tvg-name="TV Hellín" tvg-logo="https://graph.facebook.com/tvhellin/picture?width=200&height=200" group-title="Castilla-La Mancha",TV Hellín
@@ -89,8 +185,12 @@ https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8
 https://streaming.proceso.info:8888/vision6-web/stream.m3u8
 #EXTINF:-1 tvg-id="Guada.TV" tvg-name="Guada TV Media" tvg-logo="https://graph.facebook.com/canalguadalajara/picture?width=200&height=200" group-title="Castilla-La Mancha",Guada TV Media
 https://cloud.fastchannel.es/mic/manifiest/hls/guadatv2/guadatv.m3u8
+#EXTINF:-1 tvg-id="7rioja.TV" tvg-name="7 Rioja" tvg-logo="https://graph.facebook.com/7riojatv/picture?width=200&height=200" group-title="Rioja",7 Rioja
+https://geo.dailymotion.com/videos/x8dhao1
 #EXTINF:-1 tvg-id="De Laredu Lin TV" tvg-name="De Laredu Lin TV" tvg-logo="https://graph.facebook.com/delaredulintv/picture?width=200&height=200" group-title="Cantabria",De Laredu Lin TV
 https://eu1.servers10.com:8081/8034/index.m3u8
+#EXTINF:-1 tvg-id="Canarias.TV" tvg-name="Televisión Canaria" tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="Canarias",Televisión Canaria
+https://cdnapi.codev8.net/apicloud/v1.0/public/iframe/8d417032-64cb-4f1e-9042-c97e05501eed
 #EXTINF:-1 tvg-id="La1_CAN.TV" tvg-name="La 1 Canarias" tvg-logo="https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg" group-title="Canarias",La 1 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2_CAN.TV" tvg-name="La 2 Canarias" tvg-logo="https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg" group-title="Canarias",La 2 Canarias
@@ -109,8 +209,32 @@ https://cloudvideo.servers10.com:8081/8028/index.m3u8
 https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 #EXTINF:-1 tvg-id="Radio Calima TV" tvg-name="Radio Calima TV" tvg-logo="https://graph.facebook.com/calimafm/picture?width=200&height=200" group-title="Canarias",Radio Calima TV
 https://nrvideo1.newradio.it:443/calimafm/calimafm/playlist.m3u8
+#EXTINF:-1 tvg-id="La7.TV" tvg-name="La 7" tvg-logo="https://graph.facebook.com/cyltv/picture?width=200&height=200" group-title="Castilla y León",La 7
+https://www.cyltv.es/live/La7
+#EXTINF:-1 tvg-id="La8CYL.TV1" tvg-name="La 8 Avila" tvg-logo="https://graph.facebook.com/la8avila/picture?width=200&height=200" group-title="Castilla y León",La 8 Avila
+https://www.cyltv.es/live/La8Avila
+#EXTINF:-1 tvg-id="La8CYL.TV2" tvg-name="La 8 Bierzo" tvg-logo="https://graph.facebook.com/La8Bierzo/picture?width=200&height=200" group-title="Castilla y León",La 8 Bierzo
+https://www.cyltv.es/Live/La8Bierzo
+#EXTINF:-1 tvg-id="La8CYL.TV3" tvg-name="La 8 Burgos" tvg-logo="https://graph.facebook.com/La8Burgos/picture?width=200&height=200" group-title="Castilla y León",La 8 Burgos
+https://www.cyltv.es/live/La8Burgos
+#EXTINF:-1 tvg-id="La8CYL.TV4" tvg-name="La 8 Leon" tvg-logo="https://graph.facebook.com/la8leon/picture?width=200&height=200" group-title="Castilla y León",La 8 Leon
+https://www.cyltv.es/live/La8Leon
+#EXTINF:-1 tvg-id="La8CYL.TV5" tvg-name="La 8 Palencia" tvg-logo="https://graph.facebook.com/La8Palencia/picture?width=200&height=200" group-title="Castilla y León",La 8 Palencia
+https://www.cyltv.es/live/La8Palencia
+#EXTINF:-1 tvg-id="La8CYL.TV6" tvg-name="La 8 Salamanca" tvg-logo="https://graph.facebook.com/la8salamanca/picture?width=200&height=200" group-title="Castilla y León",La 8 Salamanca
+https://www.cyltv.es/live/La8Salamanca
+#EXTINF:-1 tvg-id="La8CYL.TV7" tvg-name="La 8 Segovia" tvg-logo="https://graph.facebook.com/la8segovia/picture?width=200&height=200" group-title="Castilla y León",La 8 Segovia
+https://www.cyltv.es/live/La8Segovia
+#EXTINF:-1 tvg-id="La8CYL.TV8" tvg-name="La 8 Soria" tvg-logo="https://graph.facebook.com/La8Soria/picture?width=200&height=200" group-title="Castilla y León",La 8 Soria
+https://www.cyltv.es/live/La8Soria
+#EXTINF:-1 tvg-id="La8CYL.TV9" tvg-name="La 8 Valladolid" tvg-logo="https://graph.facebook.com/la8valladolid/picture?width=200&height=200" group-title="Castilla y León",La 8 Valladolid
+https://www.cyltv.es/live/La8Valladolid
+#EXTINF:-1 tvg-id="La8CYL.TV10" tvg-name="La 8 Zamora" tvg-logo="https://graph.facebook.com/la8zamora/picture?width=200&height=200" group-title="Castilla y León",La 8 Zamora
+https://www.cyltv.es/live/La8Zamora
 #EXTINF:-1 tvg-id="APUNT.TV" tvg-name="À Punt" tvg-logo="https://graph.facebook.com/apuntmedia/picture?width=200&height=200" group-title="C. Valenciana",À Punt
 https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
+#EXTINF:-1 tvg-id="7Televalencia.TV" tvg-name="7 TeleValencia" tvg-logo="https://graph.facebook.com/7televalencia2/picture?width=200&height=200" group-title="C. Valenciana",7 TeleValencia
+https://players.cdn.enetres.net/live/9E9557EFCEBB43A89CEC8FBD3C5002470210/json
 #EXTINF:-1 tvg-id="La8M.TV" tvg-name="La 8 Mediterráneo" tvg-logo="https://graph.facebook.com/la8mediterraneo/picture?width=200&height=200" group-title="C. Valenciana",La 8 Mediterráneo
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 #EXTINF:-1 tvg-id="BonDia.TV" tvg-name="Bon Dia TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1-tcbq0ib3eCa1QHDpVAmlIMJeqX3ENagdo-gMKNWMnQf5cNs6KXjJ9hf4UKoAszNelU" group-title="C. Valenciana",Bon Dia TV
@@ -171,14 +295,20 @@ https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8
 https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalReus.TV" tvg-name="Canal Reus TV" tvg-logo="https://graph.facebook.com/canalreus.cat/picture?width=200&height=200" group-title="Cataluña",Canal Reus TV
 https://ingest2-video.streaming-pro.com/creus/stream/canalreus/stream1080/chunks.m3u8
+#EXTINF:-1 tvg-id="TAC12.TV" tvg-name="TAC12" tvg-logo="https://graph.facebook.com/tacdotze/picture?width=200&height=200" group-title="Cataluña",TAC12
+https://tac12.tv/directe/
 #EXTINF:-1 tvg-id="CanalTerrassa.TV" tvg-name="Canal Terrassa" tvg-logo="https://graph.facebook.com/canalterrassa/picture?width=200&height=200" group-title="Cataluña",Canal Terrassa
 https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="VOTV.TV" tvg-name="VOTV" tvg-logo="https://graph.facebook.com/votv.cat/picture?width=200&height=200" group-title="Cataluña",VOTV
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCostaBrava.TV" tvg-name="TV Costa Brava" tvg-logo="https://graph.facebook.com/tvcostabrava/picture?width=200&height=200" group-title="Cataluña",TV Costa Brava
+https://json.instantvideocloud.net/definition/players/5431483d8bac62fffbca6b63a96918c4.json
 #EXTINF:-1 tvg-id="TVSabadell.TV" tvg-name="TV Sabadell Vallès" tvg-logo="https://graph.facebook.com/tvsabadellvalles/picture?width=200&height=200" group-title="Cataluña",TV Sabadell Vallès
 https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
 #EXTINF:-1 tvg-id="Badalona.TV" tvg-name="Televisió de Badalona" tvg-logo="https://d22hf6hy3vcb1o.cloudfront.net/Tenant_1/Asset/76678b4564d94001a89fa8ddfc78e9d8/Images/b0052fad27d14b399e4a40cf9e00ab9b" group-title="Cataluña",Televisió de Badalona
 https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVCE" tvg-name="RTVCE" tvg-logo="https://graph.facebook.com/RTVCE/picture?width=200&height=200" group-title="Ceuta",RTVCE
+https://galgo-rtvceuta.galgo.tv/video/8e2aad35-6ccc-4659-8d5d-75e68143aa9e/uri?language=es
 #EXTINF:-1 tvg-id="Telemadrid.TV" tvg-name="Telemadrid" tvg-logo="https://graph.facebook.com/telemadrid/picture?width=200&height=200" group-title="Madrid",Telemadrid
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="TelemadridINT.TV" tvg-name="Telemadrid INT" tvg-logo="https://graph.facebook.com/telemadrid/picture?width=200&height=200" group-title="Madrid",Telemadrid INT
@@ -191,6 +321,8 @@ https://cloud.fastchannel.es/normalizator/output/estutele/hls/estutele.m3u8
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 #EXTINF:-1 tvg-id="C33Madrid.TV" tvg-name="C33 Madrid" tvg-logo="https://graph.facebook.com/Canal33Madrid/picture?width=200&height=200" group-title="Madrid",C33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalRed.TV" tvg-name="Canal Red" tvg-logo="https://yt3.googleusercontent.com/8-zbW5t3EFdoTR3lGVo2lXTCXIMMpwZ3Na03a7-iA5herW8214P3hgoza9K2bSDZeEIu6ABE1iQ=s72-c-k-c0x00ffffff-no-rj" group-title="Madrid",Canal Red
+https://www.youtube.com/@CanalRedLive/live
 #EXTINF:-1 tvg-id="Distrito.TV" tvg-name="Distrito TV" tvg-logo="https://graph.facebook.com/2004860103163343/picture?width=200&height=200" group-title="Madrid",Distrito TV
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 #EXTINF:-1 tvg-id="Extremadura.TV" tvg-name="Canal Extremadura" tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="Extremadura",Canal Extremadura
@@ -209,6 +341,8 @@ https://crtvg-europa.flumotion.cloud/playlist.m3u8
 https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-id="RGAL.TV" tvg-name="Radio Galega" tvg-logo="https://graph.facebook.com/aradiogalega/picture?width=200&height=200" group-title="Galicia",Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MelillaTV.TV" tvg-name="Melilla TV" tvg-logo="https://graph.facebook.com/TelevisionMelilla/picture?width=200&height=200" group-title="Melilla",Melilla TV
+https://www.dailymotion.com/player/metadata/video/x9jhjqk?embedder=https%3A%2F%2Fplaymelilla.es%2F&geo=1&player-id=x19ukg&publisher-id=x3hrqpe&enableAds=0&locale=es&dmV1st=34849ddf-889a-fe62-03fc-a5a9deb4e7f8&dmTs=63175&is_native_app=0&dmViewId=1j2m76qjp0e9dd73580&parallelCalls=1
 #EXTINF:-1 tvg-id="ETB1.TV" tvg-name="ETB 1" tvg-logo="https://images14.eitb.eus/multimedia/recursos/app_nahieran/logos/v3/Telebista/etb1/Negativo.svg" group-title="País Vasco",ETB 1
 https://cdn1.etbon.eus/etb1/index.m3u8
 #EXTINF:-1 tvg-id="ETB2.TV" tvg-name="ETB 2" tvg-logo="https://images14.eitb.eus/multimedia/recursos/app_nahieran/logos/v3/Telebista/etb2/Negativo.svg" group-title="País Vasco",ETB 2
@@ -217,6 +351,24 @@ https://cdn1.etbon.eus/etb2/index.m3u8
 https://cdn1.etbon.eus/etb1on/index.m3u8
 #EXTINF:-1 tvg-id="etb-2on.TV" tvg-name="ETB2 ON" tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/4094ae91-ca1e-474e-b2fc-df4f9ff164ee.png" group-title="País Vasco;Internacional",ETB2 ON
 https://cdn1.etbon.eus/etb2on/index.m3u8
+#EXTINF:-1 tvg-id="Herritxiki.TV" tvg-name="ETB Herri txiki" tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/2599ad0b-d253-4541-9973-044e0ed8c5e4.jpg" group-title="País Vasco",ETB Herri txiki
+https://fast-cdn-eitb.mediapro-dev.com/v1/channel/eitb-etbon-herri-txiki/dash.mpd
+#EXTINF:-1 tvg-id="VayaSemanita.TV" tvg-name="ETB Vaya Semanita" tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/866ed253-0a9d-4474-b51c-6d89efde9786.jpg" group-title="País Vasco",ETB Vaya Semanita
+https://fast-cdn-eitb.mediapro-dev.com/v1/channel/eitb-vaya-semanita/dash.mpd
+#EXTINF:-1 tvg-id="ETBVascos.TV" tvg-name="ETB Vascos por el mundo" tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/b0cca1b6-65af-456a-b11e-ad54f1f12dad.jpg" group-title="País Vasco",ETB Vascos por el mundo
+https://fast-cdn-eitb.mediapro-dev.com/v1/channel/eitb-etbon-gastronomia/dash.mpd
+#EXTINF:-1 tvg-id="Conquistador.TV" tvg-name="ETB Conquistador" tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/2945a8ad-1650-4811-8996-528afd1eb9ed.jpg" group-title="País Vasco",ETB Conquistador
+https://fast-cdn-eitb.mediapro-dev.com/v1/channel/eitb-etbon-conquistador/dash.mpd
+#EXTINF:-1 tvg-id="ETBElTiempo.TV" tvg-name="ETB El Tiempo" tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/ecb46cb4-4c59-494f-9651-6250dd7d7532.jpg" group-title="País Vasco",ETB El Tiempo
+https://cdn1.etbon.eus/meteo/index.mpd
+#EXTINF:-1 tvg-id="TPA.TV" tvg-name="TPA7" tvg-logo="https://graph.facebook.com/RTPAoficial/picture?width=200&height=200" group-title="P. de Asturias",TPA7
+https://www.rtpa.es/tpa-television
+#EXTINF:-1 tvg-id="Navarra TV.TV" tvg-name="Navarra TV" tvg-logo="https://graph.facebook.com/NavarraTelevision/picture?width=200&height=200" group-title="Navarra",Navarra TV
+https://www.dailymotion.com/player/metadata/video/x8dhap9?embedder=https%3A%2F%2Fwww.natvplay.es%2F&geo=1&player-id=x11h8c&publisher-id=x2mgfup&enableAds=0&locale=es&dmV1st=14499787-df6b-4c81-5927-f9993959faf9&dmTs=905228&is_native_app=0&dmViewId=1j3aqb7q48151e235fc&parallelCalls=1
+#EXTINF:-1 tvg-id="IB3.TV" tvg-name="IB3" tvg-logo="https://graph.facebook.com/IB3org/picture?width=200&height=200" group-title="Baleares",IB3
+https://www.youtube.com/channel/UCff_CBVJDTHP4wOHPjP5BMg/live
+#EXTINF:-1 tvg-id="7RM.TV" tvg-name="7 R. de Murcia" tvg-logo="https://graph.facebook.com/la7tele/picture?width=200&height=200" group-title="Murcia",7 R. de Murcia
+https://www.la7tv.es/video/a-la-carta/7tv-en-directo/20220810150726000939.html
 #EXTINF:-1 tvg-id="arabitvyecla.TV" tvg-name="Arabí TV Yecla" tvg-logo="https://graph.facebook.com/arabitvyecla/picture?width=200&height=200" group-title="Murcia",Arabí TV Yecla
 https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 tvg-id="PopularMurcia.TV" tvg-name="Popular TV Murcia" tvg-logo="https://pbs.twimg.com/profile_images/61224728/populartvtwitter_200x200.png" group-title="Murcia",Popular TV Murcia
@@ -251,6 +403,8 @@ https://ondacadiztv.es:30443/octv/directo_multi/playlist.m3u8
 https://5f71743aa95e4.streamlock.net:1936/Teleonuba/_definst_/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="canalcosta.TV" tvg-name="Canal Costa" tvg-logo="https://graph.facebook.com/canalcosta/picture?width=200&height=200" group-title="Andalucía",Canal Costa
 https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/_definst_/endirecto/playlist.m3u8
+#EXTINF:-1 tvg-id="HuelvaTelevision.TV" tvg-name="Huelva Television" tvg-logo="https://graph.facebook.com/huelvatv/picture?width=200&height=200" group-title="Andalucía",Huelva Television
+https://www.youtube.com/@HTV-HuelvaTelevision/live
 #EXTINF:-1 tvg-id="9LaLoma.TV" tvg-name="9 la Loma TV" tvg-logo="https://graph.facebook.com/9laloma/picture?width=200&height=200" group-title="Andalucía",9 la Loma TV
 https://9laloma.tv/live.m3u8
 #EXTINF:-1 tvg-id="DiezTV.TV" tvg-name="Diez TV Úbeda" tvg-logo="https://graph.facebook.com/dieztv/picture?width=200&height=200" group-title="Andalucía",Diez TV Úbeda
@@ -311,8 +465,12 @@ https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Net.TV" tvg-name="Net TV" tvg-logo="https://graph.facebook.com/CanalNetAr/picture?width=200&height=200" group-title="Internacional",Net TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Bolivia.TV" tvg-name="Bolivia TV" tvg-logo="https://graph.facebook.com/BTVCanalOficial/picture?width=200&height=200" group-title="Internacional",Bolivia TV
+https://geo.dailymotion.com/video/x9nzqpo.json?legacy=true&embedder=https%3A%2F%2Fwww.boliviatv.bo%2F&geo=1&player-id=x12yfi&publisher-id=x36ur4y&enableAds=0&locale=es&dmV1st=14499787-df6b-4c81-5927-f9993959faf9&dmTs=905228&is_native_app=0&dmViewId=1jfnim9sg88e74af55f&parallelCalls=1
 #EXTINF:-1 tvg-id="TVPArgentina.TV" tvg-name="TVP Argentina" tvg-logo="https://graph.facebook.com/TVPublica/picture?width=200&height=200" group-title="Internacional",TVP Argentina
 https://g1.proy-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8
+#EXTINF:-1 tvg-id="NUNIVISION.TV" tvg-name="N+ UNIVISION" tvg-logo="https://yt3.googleusercontent.com/1J3Ol7Jq1yf3byJi-W6goxRdaJRknQqOO9ev-SUYH9qdmtTWZrNFEi6WEQZn1K5GiEtH20Ldgw=s160-c-k-c0x00ffffff-no-rj" group-title="Internacional;Informativos",N+ UNIVISION
+https://www.youtube.com/@nmasunivision/live
 #EXTINF:-1 tvg-id="A24.TV" tvg-name="A24" tvg-logo="https://graph.facebook.com/A24com/picture?width=200&height=200" group-title="Internacional",A24
 https://g1.proy-slo.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="TN.TV" tvg-name="TN" tvg-logo="https://graph.facebook.com/todonoticias/picture?width=200&height=200" group-title="Internacional",TN
